@@ -232,12 +232,14 @@ These talks are also the record of the underlying delivery work:
 
 ## Notes for reuse
 
-- **Two figure discrepancies to resolve before external use.** The Keeping It Real campaign metrics
-  differ across the speeches — one gives "over 770k impressions, almost 400k accounts reached", while
-  two others give "over 130,000 accounts and nearly 400,000 views". These may be different metrics
-  (impressions vs accounts vs views) or different reporting dates, but pick one authoritative source
-  before quoting. Separately, the previous GWS Team Leader is named differently in two speeches; check
-  which is correct before repeating the West Ball origin story publicly.
+- **Keeping It Real figures — resolved.** The campaign evaluation report is the authoritative source:
+  **440,390 total digital reach and views**, **776,242 impressions**, **398,322 paid reach**, over five
+  weeks. The Keeping It Real speech ("over 770k impressions, almost 400k accounts reached") is
+  therefore correct. The Multicultural Health Conference and WSSHC speeches give "over 130,000
+  accounts and nearly 400,000 views", which does not reconcile with the report — **do not reuse that
+  figure**. See [the campaign entry](../campaigns/keeping-it-real-2025.md).
+- **Still to check:** the previous GWS Team Leader is named differently in two speeches. Confirm which
+  is correct before repeating the West Ball origin story publicly.
 - ACON Westie follower counts grow across the documents (≈1.2k → 1.7k Instagram / 2.2k all platforms),
   reflecting different delivery dates. Quote with a date attached, or use "fastest-growing ACON social
   media to date", which is stable.
