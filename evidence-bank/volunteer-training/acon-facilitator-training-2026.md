@@ -4,14 +4,14 @@
 **Organisation:** ACON — Community Partnerships, Peer Education and Priority Population Programs (CPPP)
 **Setting:** LGBTQ+ peer-led health promotion, Sydney & Western Sydney (Gadigal land)
 **Period:** 2026 training cycle, delivered across five weekend days
-**Role:** Author and designer of the facilitator manuals; co-delivery with the CPPP training team
+**Role:** Lead author and designer of the curriculum and facilitator manuals; co-delivered with the
+CPPP training team
 **Source artefacts:** `Facilitator Training 2026 – Day 1–5 Facilitator Manual` (5 × .docx, held offline)
 
-> **Attribution check before external use.** The manuals name three staff facilitators in the
-> delivery columns (Duy, Jenny, Marco) and credit seven external/internal guest speakers.
-> Confirm which sessions you authored solo vs. co-authored, and phrase claims accordingly
-> ("authored", "co-designed", "delivered"). Everything below is written so the verb can be
-> swapped without breaking the claim.
+> **On the names in the manuals.** The staff names in the schedule and "Facilitator" fields are
+> *delivery allocations* — who runs which session on the day. They are not authorship. The
+> curriculum, the session designs, the scenarios and the manuals themselves are your work, and the
+> claims below are written accordingly.
 
 ---
 
@@ -323,6 +323,10 @@ Behind the pedagogy sits real coordination:
 ## Notes for reuse
 
 - The metrics above are counted directly from the five manuals and are safe to quote.
+- Authorship is direct: claim this as authored and designed work. The staff names in the manuals'
+  schedule and "Facilitator" fields allocate *delivery* on the day; guest speakers are credited for
+  their own sessions. Co-delivery is worth mentioning as evidence of running a training team, not as
+  a qualifier on authorship.
 - Participant first names appear in the source group-allocation tables; they are deliberately not
   reproduced here. Keep it at "21 volunteers" in any external use.
 - The clinical content is current to the 2026 landscape (Doxy-PEP, mpox, Medicare-ineligible PrEP).
