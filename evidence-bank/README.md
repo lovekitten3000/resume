@@ -11,6 +11,9 @@ when the specifics have faded.
 | Entry | Type | Period |
 |---|---|---|
 | [ACON Facilitator Training 2026](volunteer-training/acon-facilitator-training-2026.md) | Curriculum design, authoring and delivery — 5-day peer facilitator training, 21 volunteers | 2026 |
+| [HIV & multicultural communities in GWS — presentations](presentations/hiv-multicultural-communities-gws-presentations.md) | Professional speaking, sector advocacy and knowledge translation — 4 conference/webinar presentations | — |
+
+Entries are cross-linked where they evidence the same underlying practice.
 
 ## Entry structure
 
