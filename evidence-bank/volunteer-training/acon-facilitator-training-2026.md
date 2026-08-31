@@ -204,6 +204,68 @@ Behind the pedagogy sits real coordination:
 - A named 12-month workshop pipeline handed to volunteers on the final day, converting training
   completion into rostered delivery.
 
+### 8. Teaching a method for contested problems, not just covering hard content
+
+"The topics were complex" is a weak claim — everyone says it. The defensible claim is narrower and
+better: **the training teaches a transferable analytical method for reasoning about contested,
+structural problems**, and does it without pretending the problems have clean answers.
+
+The manuals name this as an explicit objective rather than a by-product. Day 3 tells volunteers that
+beyond running workshops, their perspectives will be drawn on "through consultation, policy
+discussions, community engagement and other spaces", and hands them four portable critical questions
+to carry into those rooms:
+
+> Who is being included and who may be missing? Whose voices are being prioritised? Whose experiences
+> are being treated as the default? How are issues being framed, and who benefits from that framing?
+
+That is analytical tooling, not topic coverage. The same four questions are then reused as the
+reflection prompts across all five racism scenarios — taught, then immediately applied.
+
+The design also **refuses false certainty**, which is the harder instructional choice:
+
+- The Day 1 true/false statements are described in the manual as "difficult and, in some cases,
+  deliberately ambiguous" — participants must justify a position, not retrieve an answer.
+- On offensive comments: "Our job is not to shut them down. It's to draw them out" — conflict is
+  reframed as material to be facilitated rather than suppressed, with healthy conflict explicitly
+  defined.
+- Positionality is separated from gatekeeping: "not about who is allowed to participate in a
+  conversation", while still requiring reflection on what one brings and lacks.
+- The difficult-behaviours strategies are stated to be "not a checklist or a one-size-fits-all
+  approach", and competence is defined as willingness to reflect and receive feedback rather than
+  never being wrong.
+
+Volunteers are therefore trained to hold ambiguity, locate a problem at the structural level, and
+argue a position — while being explicitly relieved of the expectation of expertise. That combination
+is difficult to teach and is rare in volunteer training.
+
+**Corroboration: the same analysis is delivered to professional audiences.** The intellectual content
+of the training is not pitched down for volunteers — it is the same critique presented to clinicians,
+health districts and national sector audiences:
+
+| Presentation | Audience | Shared content |
+|---|---|---|
+| HIV Educators Meeting webinar (national) | HIV sector workforce nationally; co-presented with an ACON colleague and a Liverpool Hospital social worker | Deficit narrative, lack of lived experience in the sector, racism as a structural health determinant |
+| Multicultural Health Conference (Naarm/Melbourne) | Multicultural health sector, interstate | Divergent HIV epidemic in GWS, deficit narrative, culture-first practice |
+| Western Sydney Sexual Health Centre | Clinicians and sexual health service staff | Same analysis, plus service-level collaboration |
+| "Keeping It Real" campaign presentation | Sector/stakeholder webinar | Culture-first campaign design, power-sharing with community |
+
+The deficit-narrative critique presented at these events — that multicultural communities are framed
+by what they lack, blaming culture rather than adapting services — is the same argument the Day 3
+racism scenarios make in workshop form. **The training translates conference-level sector analysis
+into something a first-time volunteer facilitator can hold and use.**
+
+The pedagogy transfers in the other direction too. The HEM webinar opens with a roleplay in which the
+audience acts as consultants on a women's health centre, has every suggestion deflected by a plausible
+NGO spokesperson, watches the project fail, and is only then told: "The counter arguments you've heard
+in this activity, they're from a male NGO spokesperson and have been used against women. But we hear
+very similar things when it comes to working with multicultural communities" — closing with "hold onto
+your sense of injustice and think of it as an invitation to do better."
+
+That is structurally identical to the training's Stevo worldview activity and HIV Cure simulation:
+run a process, let the participants' own output become the evidence, reveal the design, then convert
+discomfort into responsibility. The same instructional technique is being used on senior professional
+audiences and on volunteers.
+
 ---
 
 ## Capabilities this evidences
